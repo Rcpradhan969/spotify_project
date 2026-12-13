@@ -1,0 +1,16 @@
+{
+	"name": "adf-git-ram",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "49b3e0ec-3873-4bff-b50f-b9c6580723dc",
+		"tenantId": "2095522e-ae36-426e-875a-55832349cb1b"
+	}
+}

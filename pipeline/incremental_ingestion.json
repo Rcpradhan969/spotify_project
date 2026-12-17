@@ -110,7 +110,7 @@
 						"parameters": {
 							"container": "bronze",
 							"folder": {
-								"value": "@{concat(pipeline().parameters.table,'_','cdc')}",
+								"value": "@concat(pipeline().parameters.table,'_cdc')",
 								"type": "Expression"
 							},
 							"file": "cdc.json"
@@ -287,7 +287,7 @@
 									"parameters": {
 										"container": "bronze",
 										"folder": {
-											"value": "@{concat(pipeline().parameters.table),'_','cdc'}",
+											"value": "@concat(pipeline().parameters.table,'_cdc')",
 											"type": "Expression"
 										},
 										"file": "cdc.json"
